@@ -1,0 +1,1 @@
+Judge evidence: TF.js training logs and SHA-256 credential fingerprint verification screenshots.
